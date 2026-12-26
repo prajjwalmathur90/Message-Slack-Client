@@ -1,0 +1,77 @@
+:root {
+  /* Surface & Neutrals */
+  --color-bg: #f6f7f5;
+  --color-surface: #ffffff;
+  --color-surface-subtle: #f1f3f1;
+  --color-surface-hover: #eaecea;
+  --color-surface-pressed: #e2e6e2;
+
+  /* Rail (deep botanical charcoal) */
+  --color-rail-bg: #18201c;
+  --color-rail-hover: #25302a;
+  --color-rail-border: #27322c;
+  --color-rail-text: #d6ddd8;
+  --color-rail-muted: #8c9890;
+
+  /* Text */
+  --color-text: #1c221e;
+  --color-text-secondary: #566059;
+  --color-text-muted: #6c766f;
+  --color-text-inverse: #ffffff;
+
+  /* Borders */
+  --color-border: #e2e6e2;
+  --color-border-strong: #ccd3cd;
+  --color-border-input: #d2d8d3;
+
+  /* Restrained Forest Green Accent */
+  --color-accent: #176b4a;
+  --color-accent-hover: #12563b;
+  --color-accent-active: #0d442e;
+  --color-accent-tint: #e4efea;
+  --color-accent-tint-hover: #d8e7e0;
+  --color-accent-text: #125238;
+  --color-focus-ring: rgba(23, 107, 74, 0.18);
+
+  /* Semantic States */
+  --color-danger: #a62c2b;
+  --color-danger-bg: #fbeceb;
+  --color-danger-border: #eecbc9;
+  --color-warning: #8f5e00;
+  --color-warning-bg: #fbf4e2;
+  --color-warning-border: #ead7a4;
+  --color-success: #176b4a;
+  --color-success-bg: #e9f3ee;
+  --color-success-border: #c5dfd3;
+
+  /* Typography */
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, monospace;
+
+  /* Radii (deliberate & restrained — never pill buttons) */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-full: 9999px;
+
+  /* Minimal Shadows */
+  --shadow-card: 0 1px 2px rgba(20, 26, 22, 0.04),
+    0 6px 20px rgba(20, 26, 22, 0.04);
+  --shadow-popover: 0 4px 16px rgba(20, 26, 22, 0.1),
+    0 1px 3px rgba(20, 26, 22, 0.06);
+  --shadow-modal: 0 16px 48px rgba(16, 22, 18, 0.18),
+    0 2px 6px rgba(16, 22, 18, 0.08);
+
+  /* Layout dimensions */
+  --rail-width: 60px;
+  --sidebar-width: 248px;
+  --header-height: 58px;
+  --drawer-width: 272px;
+
+  /* Transitions */
+  --ease-fast: 120ms ease;
+  --ease-base: 160ms ease;
+}
